@@ -63,7 +63,7 @@
             this.btnDatabaseAction.Name = "btnDatabaseAction";
             this.btnDatabaseAction.Size = new System.Drawing.Size(106, 23);
             this.btnDatabaseAction.TabIndex = 14;
-            this.btnDatabaseAction.Text = "Restore";
+            this.btnDatabaseAction.Text = "Backup";
             this.btnDatabaseAction.UseVisualStyleBackColor = true;
             this.btnDatabaseAction.Click += new System.EventHandler(this.btnDatabaseAction_Click);
             // 
